@@ -6,10 +6,10 @@
 Summary:	Lean and fast full-featured word processor
 Name:		abiword
 Version:	3.0.8
-Release:	3
+Release:	4
 License:	GPLv2+
 Group:		Office
-Url:		https://www.abisource.com/
+Url:		https://gitlab.gnome.org/World/AbiWord
 #Source0:	http://www.abisource.com/downloads/abiword/%{version}/source/%{name}-%{version}.tar.gz
 Source0:	https://gitlab.gnome.org/World/AbiWord/-/archive/release-%{version}/AbiWord-release-%{version}.tar.bz2
 Source100:	abiword.rpmlintrc
